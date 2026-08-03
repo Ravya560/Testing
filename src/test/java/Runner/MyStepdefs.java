@@ -8,6 +8,7 @@ public class MyStepdefs {
     @Given("user is on landing page")
     public void userIsOnLandingPage() {
         System.out.println("Login feature called");
+        System.out.println("Git testing");
     }
 
     @When("user enters username and password")
